@@ -90,3 +90,46 @@ button:hover {
     background: var(--toggle-bg);
     color: var(--toggle-text);
 }
+
+.contact-section {
+    margin-top: 50px;
+    padding: 40px 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    backdrop-filter: blur(5px);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: var(--ball-bg);
+    color: var(--ball-text);
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.form-group textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.submit-btn {
+    background: var(--btn-bg) !important;
+    margin: 0 !important;
+}
+
+.submit-btn:hover {
+    background: var(--btn-hover) !important;
+}
