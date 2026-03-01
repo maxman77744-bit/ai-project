@@ -133,3 +133,14 @@ button:hover {
 .submit-btn:hover {
     background: var(--btn-hover) !important;
 }
+
+.comments-section {
+    margin-top: 50px;
+    padding: 20px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    margin-bottom: 50px;
+}
