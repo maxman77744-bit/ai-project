@@ -1,104 +1,22 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>🎉 간단 복권 추첨기</title>
-
-<style>
-body {
-    font-family: 'Arial', sans-serif;
-    text-align: center;
-    background: linear-gradient(135deg, #4facfe, #00f2fe);
-    color: white;
-    margin: 0;
-    padding: 0;
-}
-
-.container {
-    margin-top: 100px;
-}
-
-h1 {
-    font-size: 40px;
-}
-
-.numbers {
-    margin: 30px 0;
-}
-
-.ball {
-    display: inline-block;
-    width: 60px;
-    height: 60px;
-    line-height: 60px;
-    border-radius: 50%;
-    background: white;
-    color: black;
-    font-weight: bold;
-    font-size: 22px;
-    margin: 10px;
-    transition: transform 0.3s ease;
-}
-
-.ball.show {
-    transform: scale(1.2);
-}
-
-button {
-    padding: 12px 25px;
-    font-size: 18px;
-    border: none;
-    border-radius: 30px;
-    cursor: pointer;
-    background: #ffcc00;
-    font-weight: bold;
-}
-
-button:hover {
-    background: #ffdd33;
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎉 간단 복권 추첨기</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+    <button id="theme-toggle-btn" class="theme-toggle" onclick="toggleTheme()">🌙 다크 모드</button>
 
-<div class="container">
-    <h1>🎉 복권 추첨기 🎉</h1>
-    <div class="numbers" id="numbers"></div>
-    <button onclick="drawLotto()">추첨하기</button>
-</div>
+    <div class="container">
+        <h1>🎉 복권 추첨기 🎉</h1>
+        <div class="numbers" id="numbers"></div>
+        <button onclick="drawLotto()">추첨하기</button>
+    </div>
 
-<script>
-function drawLotto() {
-    const numbersDiv = document.getElementById("numbers");
-    numbersDiv.innerHTML = "";
-
-    let numbers = [];
-    while(numbers.length < 6){
-        let num = Math.floor(Math.random() * 45) + 1;
-        if(!numbers.includes(num)){
-            numbers.push(num);
-        }
-    }
-
-    numbers.sort((a,b) => a-b);
-
-    numbers.forEach((num, index) => {
-        setTimeout(() => {
-            const ball = document.createElement("div");
-            ball.className = "ball";
-            ball.textContent = num;
-            numbersDiv.appendChild(ball);
-
-            setTimeout(() => {
-                ball.classList.add("show");
-            }, 50);
-
-        }, index * 500);
-    });
-}
-</script>
-
+    <script src="main.js"></script>
 </body>
 </html>
+2
